@@ -1,0 +1,163 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+  
+}
+.nav-ul{
+    list-style: none;
+    display: flex;
+    margin-top: 20px;
+    margin-left: 100px;
+    gap: 100px;
+    cursor: pointer;
+    
+}
+.blog{
+    color: #7C4EE4;
+}
+.contact{
+    /* border: 2px;
+    height: 2px; */
+    padding: 20px ;
+    background-color: #7C4EE4;
+    color: white;
+    border-radius: 10px;
+    align-items: center;
+}
+.nav-header{
+    display: flex;
+    gap: 100px;
+    align-items: center;
+    
+    
+}
+.section-1{
+    background-color: #7C4EE4;
+}
+
+.nav-section2{
+    margin-top: 150px;
+    margin-left: 100px;
+    color: #FFFFFF;
+}
+.main-ai{
+    font-size: 48px;
+}
+.nav-section1{
+    margin: auto;
+    padding: 50px;
+    background-color: #7C4EE4;
+    
+}
+.img-ai{
+    height: 500px;
+    width: 500px;
+    margin-left: 700px;
+    margin-top: -500px;
+}
+.read-more{
+    border: 2px;
+    padding: 20px;
+    
+    border-radius: 10px;
+}
+/* page 2 styling */
+.section-2{
+    display: flex;
+   margin: 3px;
+   padding: 3px;
+   
+}
+.page-2{
+    
+    margin: auto;
+    padding: auto ;
+   
+}
+
+.pic-2{
+    width: 1200px;
+     height: 700px; 
+    margin-top: 30px;
+
+}
+.para-1{
+    display: flex;
+}
+.para{
+    background-color:white;
+    margin-left: 476px;
+    margin-top: -350px;
+    position: relative;
+      /* margin: 3px; */
+     padding: 40px; 
+    width: 800px;
+    border-radius: 20px;
+
+
+
+}
+.game{
+    font-size: 40px;
+}
+.read{
+    color: purple;
+    padding: 20px;
+    border: 4px solid purple;
+    border-radius: 10px;
+}
+
+/* section 3 styling */
+
+.section-3{
+    display: flex;
+   margin: 3px;
+   padding: 3px;
+   
+}
+.recent-post{
+    display: flex;
+    gap: 700px;
+    margin-left: 70px;
+    font-size: 25px;
+}
+.view{
+    background-color: #7C4EE4;
+    padding: 20px;
+    font-size: 12px;
+    border-style: none;
+    border-radius: 10px;
+    color: white;
+}
+/* section 4 styling  */
+
+.section-4{
+    display: flex;
+   margin: 3px;
+   padding: 3px;
+   
+}
+.pic-3{
+    height: 456px;
+    margin-left: 70px;
+    
+}
+.dev{
+    margin-left: 80px;
+}
+.bootstrap{
+    display: flex;
+    gap: 95px;
+    margin-left: 75px;
+}
+.poppular{
+    margin-left:70px;
+}
+.bootstarp-2{
+    display: flex;
+    gap: 95px;
+    margin-left: 75px;
+
+}
